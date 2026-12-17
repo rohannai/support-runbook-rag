@@ -28,7 +28,7 @@ The command sends retrieved passages to Ollama, requests structured claims and s
 
 ### Hybrid retrieval
 
-Build a separate index with Ollama embeddings. The search ranks passages with BM25 and cosine similarity, then combines both rankings with reciprocal rank fusion. Use the same index path in subsequent commands.
+Build an index with Ollama embeddings. The search ranks passages with BM25 and cosine similarity, then combines both rankings with reciprocal rank fusion. Use the same index path in subsequent commands.
 
 ```sh
 ollama pull nomic-embed-text
