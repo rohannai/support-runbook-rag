@@ -1,0 +1,16 @@
+[
+  {"question":"How long does contractor VPN access last?", "source":"access.md", "evidence":"expires after 30 days"},
+  {"question":"Who approves an MFA reset after a lost device?", "source":"access.md", "evidence":"approval from the caller's direct manager"},
+  {"question":"When are active sessions revoked for an involuntary departure?", "source":"access.md", "evidence":"suspend the identity at the time provided by HR"},
+  {"question":"How often are external status page updates posted during a severity-one incident?", "source":"incidents.md", "evidence":"every 30 minutes"},
+  {"question":"What is the deadline for publishing the post-incident review?", "source":"incidents.md", "evidence":"within five business days"},
+  {"question":"When does the production deployment freeze start and end?", "source":"releases.md", "evidence":"Friday 17:00 UTC until Monday 08:00 UTC"},
+  {"question":"How much production traffic goes to a canary deployment?", "source":"releases.md", "evidence":"5% of production traffic"},
+  {"question":"What compatibility check is required when rolling back a database schema change?", "source":"releases.md", "evidence":"previous application version works with the new schema"},
+  {"question":"How long are encrypted database snapshots retained?", "source":"retention.md", "evidence":"retained for 14 days"},
+  {"question":"Who authorizes restoration of production data?", "source":"retention.md", "evidence":"database owner and the duty manager"},
+  {"question":"Can employees expense home office furniture?", "source":null, "evidence":null},
+  {"question":"Does the organization offer dental insurance?", "source":null, "evidence":null},
+  {"question":"How much does a customer pay for a support export?", "source":null, "evidence":null},
+  {"question":"Does contractor VPN access support WireGuard?", "source":null, "evidence":null}
+]

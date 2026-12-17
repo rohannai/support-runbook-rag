@@ -1,0 +1,6 @@
+.env
+.rag-index.json
+.rag-index-*.tmp
+__pycache__/
+.venv/
+*.py[cod]
